@@ -101,9 +101,9 @@ if (!reduceMotion && (meshA || meshB)) {
 const typedEl = document.getElementById("typedText");
 if (typedEl) {
   const lines = [
-    "把行动力变成长期复利，把想法做成结果。",
-    "用内容连接同频者，用项目验证成长速度。",
-    "在大学阶段，提前完成能力与视野的跃迁。",
+    "把 AI 工具变成生产力，把机会直接做成结果。",
+    "用账号运营、内容表达和执行力，拿到更高质量的机会。",
+    "在大学阶段，提前完成能力、收入和视野的升级。",
   ];
 
   if (reduceMotion) {
